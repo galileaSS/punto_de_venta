@@ -1,0 +1,19 @@
+[package]
+name = "taskchain"
+version = "0.1.0"
+description = "Gestor de tareas simple"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "taskchain"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = "0.30.1"
